@@ -75,28 +75,40 @@ The learner approved the audit and map. The first map named bias and variance an
 - [x] Reviewed ordering and scope. In Module 02 the bias–variance study follows decomposition and the sweep follows regularization. Module 06 starts experiment logging before comparisons. Module 07 introduces separation before adjustment. Module 14 revisits the Module 02 curves for interpretation only.
 - [x] Cross-checked the canonical syllabus against all 63 source lines. Verified all 254 coverage rows, including ten compound requirements split across two subchapters each. Modules 2–16 plan 73 chapters, 190 subchapters, 36 required practical tasks and two optional tasks. Module 16 has no practical. These counts exclude Module 1.
 - [x] Checked prerequisite order and practical placement, verified 662 links across 30 Markdown files and two notebooks, and passed all 32 repository tests. The Module 1 map and approved chapters are unchanged.
-- [ ] Learner approval of the expanded architecture. Detailed chapter development is paused. Chapter 03 remains unstarted.
+- [x] Learner approved the complete architecture and expanded maps for all 16 modules on 2026-12-27 and authorized Module 1, Chapter 03.
+
+## Chapter 03 · Projection and least squares
+
+- [x] Confirmed sections 3.1–3.4, the projection diagram and the normal-equations portion of Lab A against the approved map.
+- [x] Drafted the projection proof, generated the right-triangle diagram and implemented the normal-equation solver.
+- [x] Drafted [Chapter 03](textbook/01-mathematical-foundations/03-projection-and-least-squares.md), including the conditioning proof, twelve exercises, [worked solutions](solutions/01-mathematical-foundations/03-projection-and-least-squares.md), revision sheet and mastery checklist.
+- [x] Built and ran [Lab A, Chapter 03](notebooks/01-mathematical-foundations/01-least-squares.ipynb) and added solver tests. QR and SVD comparisons remain scheduled for Chapters 04 and 05.
+- [x] Reviewed the Deep objectives, assumptions, proofs and all twelve exercise–solution pairs. Ran seven chapter examples and one solution example in reading order. All 355 math expressions rendered with KaTeX.
+- [x] Ran all ten notebook code cells in a fresh Python 3.12.15 kernel with NumPy 2.5.5. Confirmed the hand fit, the squared condition number example and loss of the normal matrix pivot at separation 1e−8 while the original design retained rank two.
+- [x] Regenerated the SVG twice with identical hashes and inspected its rendered Markdown context. Verified axes, equal scale, labels, endpoints, right angle, squared lengths, alt text and caption. A single fixed triangle shows both candidates. Animation and widget checks are inapplicable. Lab output is numerical.
+- [x] Passed 51 repository tests, checked 679 links across 35 Markdown files and notebooks, and passed the whitespace check. No unresolved chapter issues.
+- [ ] Learner review and approval of Chapter 03. Chapter 04 remains unstarted.
 
 ## Module tracker
 
 | # | Module | Status | Notes |
 |---:|---|---|---|
-| 1 | [Mathematical Foundations](textbook/01-mathematical-foundations/00-module-map.md) | Theory drafted | Chapters 01 and 02 approved. Chapter 03 paused. |
-| 2 | [Generalization and Model Fitting](textbook/02-generalization-and-model-fitting/00-module-map.md) | Map created | Detailed plan · 6 chapters, 15 subchapters · awaiting review |
-| 3 | [Linear and Logistic Models](textbook/03-linear-and-logistic-models/00-module-map.md) | Map created | Detailed plan · 6 chapters, 13 subchapters · awaiting review |
-| 4 | [Performance Estimation and Metrics](textbook/04-performance-estimation-and-metrics/00-module-map.md) | Map created | Detailed plan · 6 chapters, 19 subchapters · awaiting review |
-| 5 | [Uncertainty, Calibration and Conformal Prediction](textbook/05-uncertainty-calibration-and-conformal-prediction/00-module-map.md) | Map created | Detailed plan · 6 chapters, 17 subchapters · awaiting review |
-| 6 | [Experimental Design and Measurement Validity](textbook/06-experimental-design-and-measurement-validity/00-module-map.md) | Map created | Detailed plan · 5 chapters, 15 subchapters · awaiting review |
-| 7 | [Causal Inference and Mediation](textbook/07-causal-inference-and-mediation/00-module-map.md) | Map created | Detailed plan · 5 chapters, 15 subchapters · awaiting review |
-| 8 | [Distribution Shift and Robustness](textbook/08-distribution-shift-and-robustness/00-module-map.md) | Map created | Detailed plan · 5 chapters, 12 subchapters · awaiting review |
-| 9 | [Kernel Methods and Support Vector Machines](textbook/09-kernel-methods-and-svm/00-module-map.md) | Map created | Detailed plan · 4 chapters, 10 subchapters · awaiting review |
-| 10 | [Trees and Ensembles](textbook/10-trees-and-ensembles/00-module-map.md) | Map created | Detailed plan · 5 chapters, 17 subchapters · awaiting review |
-| 11 | [Probabilistic Models and Latent Variables](textbook/11-probabilistic-models-and-latent-variables/00-module-map.md) | Map created | Detailed plan · 5 chapters, 12 subchapters · awaiting review |
-| 12 | [Dimensionality Reduction and Representation Analysis](textbook/12-dimensionality-reduction-and-representation-analysis/00-module-map.md) | Map created | Detailed plan · 4 chapters, 11 subchapters · awaiting review |
-| 13 | [Clustering](textbook/13-clustering/00-module-map.md) | Map created | Detailed plan · 4 chapters, 7 subchapters · awaiting review |
-| 14 | [Statistical Learning Theory](textbook/14-statistical-learning-theory/00-module-map.md) | Map created | Detailed plan · 4 chapters, 11 subchapters · awaiting review |
-| 15 | [Probabilistic Graphical Models](textbook/15-probabilistic-graphical-models/00-module-map.md) | Map created | Detailed plan · 4 chapters, 9 subchapters · awaiting review |
-| 16 | [Learning Beyond Full Supervision](textbook/16-learning-beyond-full-supervision/00-module-map.md) | Map created | Detailed plan · 4 chapters, 7 subchapters · awaiting review |
+| 1 | [Mathematical Foundations](textbook/01-mathematical-foundations/00-module-map.md) | Theory drafted | Chapters 01 and 02 approved. Chapter 03 verified, awaiting learner review. |
+| 2 | [Generalization and Model Fitting](textbook/02-generalization-and-model-fitting/00-module-map.md) | Map created | Detailed plan · 6 chapters, 15 subchapters · map approved |
+| 3 | [Linear and Logistic Models](textbook/03-linear-and-logistic-models/00-module-map.md) | Map created | Detailed plan · 6 chapters, 13 subchapters · map approved |
+| 4 | [Performance Estimation and Metrics](textbook/04-performance-estimation-and-metrics/00-module-map.md) | Map created | Detailed plan · 6 chapters, 19 subchapters · map approved |
+| 5 | [Uncertainty, Calibration and Conformal Prediction](textbook/05-uncertainty-calibration-and-conformal-prediction/00-module-map.md) | Map created | Detailed plan · 6 chapters, 17 subchapters · map approved |
+| 6 | [Experimental Design and Measurement Validity](textbook/06-experimental-design-and-measurement-validity/00-module-map.md) | Map created | Detailed plan · 5 chapters, 15 subchapters · map approved |
+| 7 | [Causal Inference and Mediation](textbook/07-causal-inference-and-mediation/00-module-map.md) | Map created | Detailed plan · 5 chapters, 15 subchapters · map approved |
+| 8 | [Distribution Shift and Robustness](textbook/08-distribution-shift-and-robustness/00-module-map.md) | Map created | Detailed plan · 5 chapters, 12 subchapters · map approved |
+| 9 | [Kernel Methods and Support Vector Machines](textbook/09-kernel-methods-and-svm/00-module-map.md) | Map created | Detailed plan · 4 chapters, 10 subchapters · map approved |
+| 10 | [Trees and Ensembles](textbook/10-trees-and-ensembles/00-module-map.md) | Map created | Detailed plan · 5 chapters, 17 subchapters · map approved |
+| 11 | [Probabilistic Models and Latent Variables](textbook/11-probabilistic-models-and-latent-variables/00-module-map.md) | Map created | Detailed plan · 5 chapters, 12 subchapters · map approved |
+| 12 | [Dimensionality Reduction and Representation Analysis](textbook/12-dimensionality-reduction-and-representation-analysis/00-module-map.md) | Map created | Detailed plan · 4 chapters, 11 subchapters · map approved |
+| 13 | [Clustering](textbook/13-clustering/00-module-map.md) | Map created | Detailed plan · 4 chapters, 7 subchapters · map approved |
+| 14 | [Statistical Learning Theory](textbook/14-statistical-learning-theory/00-module-map.md) | Map created | Detailed plan · 4 chapters, 11 subchapters · map approved |
+| 15 | [Probabilistic Graphical Models](textbook/15-probabilistic-graphical-models/00-module-map.md) | Map created | Detailed plan · 4 chapters, 9 subchapters · map approved |
+| 16 | [Learning Beyond Full Supervision](textbook/16-learning-beyond-full-supervision/00-module-map.md) | Map created | Detailed plan · 4 chapters, 7 subchapters · map approved |
 
 ## Progress states
 
