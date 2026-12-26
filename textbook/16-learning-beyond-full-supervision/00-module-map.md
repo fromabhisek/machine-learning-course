@@ -2,59 +2,120 @@
 
 [Roadmap](../../docs/course-roadmap.md) · [Module index](../../docs/module-index.md) · [Syllabus](../../docs/syllabus.md) · [Coverage](../../docs/syllabus-coverage.md#module-16) · [Progress](../../progress.md)
 
-**Part V · Recognize** · 1 hour in the original plan · Provisional
+**Part V · Recognize** · 1 hour in the original plan · Detailed map with provisional chapter boundaries
 
-## Objective
+## Learning objectives
 
-Identify where a learning signal comes from when labels are sparse, indirect or shared across tasks.
+- Recognize when an assumption about nearby examples conflicts with the label definition.
+- Identify how a training target was obtained and which assumptions justify its use.
+- Distinguish obtaining new labels, sharing parameters and generating targets from existing data.
 
-## Prerequisites and earlier modules
+## Prerequisites and dependencies
 
 02 and 04 — Protect held-out evaluation. 06 — Recognize annotation and measurement limitations. 12–13 — Recall representations and similarity graphs. 15 — Distinguish probabilistic inference from label propagation.
 
-## Provisional chapter sequence
+Reuse the frozen probe from Module 03 as a contrast to fine-tuning and the validation design from Module 06 for judging new supervision sources.
 
-### 01 Using unlabelled examples
+Review as needed · [Module 02](../02-generalization-and-model-fitting/00-module-map.md) · [Module 03](../03-linear-and-logistic-models/00-module-map.md) · [Module 04](../04-performance-estimation-and-metrics/00-module-map.md) · [Module 06](../06-experimental-design-and-measurement-validity/00-module-map.md) · [Module 12](../12-dimensionality-reduction-and-representation-analysis/00-module-map.md) · [Module 13](../13-clustering/00-module-map.md) · [Module 15](../15-probabilistic-graphical-models/00-module-map.md)
 
-Match the assumptions about nearby examples, groups or lower-dimensional structure to self-training and label propagation.
+## Chapter and subchapter plan
 
-**Scope** — Semi-supervised learning and the smoothness, cluster and manifold assumptions; self-training and pseudo-labelling; graph-based label propagation.
+All subchapters are **Recognize**. Read the notation, identify assumptions and explain which idea applies. Use the cases as short oral or written checks with model answers. Formal proofs and derivations are outside the required assessment.
 
-### 02 Choosing labels
+| Chapter | Builds on |
+|---|---|
+| 01 · Learning from nearby examples | Entry skills |
+| 02 · Choosing questions for a human | 01 |
+| 03 · Reusing information across tasks | 01 |
+| 04 · Supervision constructed from data | 01, 03 |
 
-Compare ways to choose which examples receive human labels.
+### 01 · Learning from nearby examples
 
-**Scope** — active learning and query strategies.
+Locate the observed labels and name the assumption that permits using unlabelled inputs.
 
-### 03 Sharing supervision
+#### 1.1 Semi-supervised learning and the smoothness, cluster and manifold assumptions
 
-Distinguish adapting an existing model by fine-tuning from learning several tasks jointly.
+Distinguish smoothness, cluster and manifold assumptions in semi-supervised learning.
 
-**Scope** — transfer learning and fine-tuning; multi-task learning.
+#### 1.2 Self-training and pseudo-labelling
 
-### 04 Creating a signal from data
+Identify the feedback loop in self-training and pseudo-labelling.
 
-Recognize self-supervised objectives and distinguish their targets from downstream evaluation labels.
+#### 1.3 Graph-based label propagation
 
-**Scope** — self-supervised objectives constructed from unlabelled data.
+Compare graph-based label propagation with probabilistic messages from Module 15.
 
-## Practice and verification
+**Mathematical reading.** Interpret a graph edge as evidence of similarity and a model score as a proposed label. No derivation of propagation updates is required.
 
-**Practical status** — None.
+**Planned worked example.** Compare a well-separated pair of groups with a graph containing a misleading bridge.
 
-[Course implementation rules](../../docs/course-roadmap.md#implementation-rules) apply if code is written.
+**Independent exercise.** Identify which assumption fails when nearby examples differ in label. Predict how an early pseudo-label error could spread.
 
-- **Study option** — No practical work or notebook is assigned. Use the prompts below for conceptual review only.
-- **Checks** — Trace which examples supply training signals and identify leakage, unreliable pseudo-labels and assumptions behind propagation. Check whether proposals compare like annotation budgets.
-- **Visual plan** — Use a small table comparing sources of labels only if the designs are difficult to distinguish in prose. No animation is needed.
+### 02 · Choosing questions for a human
 
-## Conceptual review
+Separate acquiring a new label from reusing a prediction.
 
-Classify learning scenarios, diagnose a self-reinforcing error and justify one design over an alternative. Explain the baseline, held-out evaluation and limits in words.
+#### 2.1 Active learning and query strategies
+
+Recognize active learning, the annotation budget and competing query strategies.
+
+**Mathematical reading.** Interpret a ranking of candidate queries and distinguish uncertainty from representativeness. No optimization of a query policy is required.
+
+**Planned worked example.** Given three uncertain duplicates and one novel case, compare the examples two query strategies would request.
+
+**Independent exercise.** Explain why labels collected through active selection might misrepresent performance on a population.
+
+### 03 · Reusing information across tasks
+
+Specify which parameters or observations are shared.
+
+#### 3.1 Transfer learning and fine-tuning
+
+Distinguish transfer learning, frozen features and fine-tuning.
+
+#### 3.2 Multi-task learning
+
+Identify shared and task-specific components of multi-task learning.
+
+**Mathematical reading.** Read a diagram of frozen and updated parameters and identify the task-specific terms in a weighted objective.
+
+**Planned worked example.** Contrast adapting a pretrained encoder to one new task with training shared features for two outcomes.
+
+**Independent exercise.** Identify a plausible case of harmful transfer and the comparison that would reveal it.
+
+### 04 · Supervision constructed from data
+
+Trace the target back to its origin before interpreting pretraining success.
+
+#### 4.1 Self-supervised objectives constructed from unlabelled data
+
+Identify self-supervised targets constructed from unlabelled data and the assumptions behind reuse.
+
+**Mathematical reading.** Recognize a target formed from the input itself and distinguish its prediction loss from a downstream evaluation metric.
+
+**Planned worked example.** Contrast a withheld token, a model-generated class and a human judgment for the same text.
+
+**Independent exercise.** Classify the three sources of supervision and challenge a claim that predicting tokens alone verifies reasoning safety.
+
+## Practical work and verification
+
+**Syllabus status.** None.
+
+No implementation, notebook, experiment or automated numerical test is assigned. Check the learner’s reasoning using the cases above.
+
+## Visualization plan
+
+Use a static table only when the same examples can receive targets from different sources. Compare who supplies each target and where errors enter. No parameter sweep or animation is necessary.
 
 ## Research connection
 
 When can model-produced labels amplify a judge's mistakes in a safety dataset? Identify where independent human review would be informative.
+
+## Mastery assessment
+
+Classify learning scenarios, diagnose a self-reinforcing error and justify one design over an alternative. Explain the baseline, held-out evaluation and limits in words.
+
+**Transfer check.** For an unfamiliar study, name the supervision source, one assumption, one failure mode and an independent check. A verbal comparison suffices. No training run or additional project is required.
 
 ## Handoff
 
