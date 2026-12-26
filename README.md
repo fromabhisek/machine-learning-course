@@ -1,0 +1,34 @@
+# Machine Learning: From First Principles to Research Practice
+
+This repository contains a sequential, research-oriented machine learning course designed for Abhisek Kar.
+
+The course is built around one objective: develop understanding that is intuitive enough to visualize, mathematical enough to derive, practical enough to implement, and critical enough to support independent research—especially research involving LLM reasoning, safety, robustness and evaluation.
+
+## Canonical learning contract
+
+- English only.
+- Markdown is the canonical source of theory.
+- Jupyter notebooks contain executable implementations, experiments and visualizations.
+- PDFs are clean reading exports of finalized Markdown material.
+- Modules are studied sequentially, one after another.
+- No fixed timeline is imposed; the learner controls the pace.
+- Quality, correctness, clarity and mastery take priority over speed.
+- Static, animated or interactive visualization is used only when it materially improves understanding.
+
+## Repository guide
+
+- `docs/` — course charter, syllabus, pedagogy and technical standards
+- `textbook/` — complete conceptual and mathematical material
+- `notebooks/` — executable learning notebooks
+- `implementations/` — reusable from-scratch implementations
+- `visualizations/` — standalone visual and animated demonstrations
+- `exercises/` — problems and assignments
+- `solutions/` — detailed solutions
+- `revision/` — summaries, formula sheets and mastery checklists
+- `research-companion/` — research connections, papers and reproduction notes
+- `datasets/` — small, documented datasets used by the course
+- `tests/` — correctness and regression tests
+
+## Current status
+
+The repository foundation and course specification are established. Module 1 content has not yet been written; see `progress.md`.
