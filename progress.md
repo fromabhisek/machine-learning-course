@@ -13,17 +13,44 @@ Last updated: 2026-12-26
 - [x] Depth levels recorded
 - [x] Chapter design standard recorded
 - [x] Technical stack and verification standards recorded
-- [ ] Module 1 content started
+- [x] Repository and specification audited
+- [x] Module 1 map created
+- [x] Module 1 map approved by learner
+- [x] Follow-up coverage check completed
+- [x] Module 1 chapter drafting started
 - [ ] Module 1 reviewed
 - [ ] Module 1 notebooks completed
 - [ ] Module 1 exercises and solutions completed
-- [ ] Optional PDF export (not required)
+
+## Repository audit · 2026-12-26
+
+- Read the README, charter, syllabus, technical standards and tracker in full. All 12 directories in the README exist locally. Git omits empty directories on a fresh clone. The extra `references/` directory is empty and undocumented.
+- The five parts cover 16 sequential modules. The tracker matches their order and names (SVM is expanded in Module 9). All were unstarted at audit. No existing lessons or practical work needed migration.
+- The charter records the research goal, teaching sequence, depth, mastery and verification criteria. The syllabus assigns depth by module and leaves the subtopics and proof selection to the map.
+- The standards allow optional PDF export. The current instruction rules it out. Markdown is canonical and notebooks are for practice.
+
+## Module 1 · Follow-up coverage check
+
+The learner approved the audit and map. The original map named bias and variance and partially covered limit laws. The remaining requested details are now explicit at Deep depth. These entries track planned coverage, not completed lessons.
+
+- 9.3–9.5 cover estimator bias, variance and consistency, Markov, Chebyshev and Hoeffding inequalities, weak and strong laws of large numbers and the central limit theorem.
+- 9.6–9.8 cover bootstrap, exponential families, sufficient statistics, MAP estimation and conjugate priors.
+- 12.5 and 13.6 cover subgradients and proximal operators. 13.5 covers Newton and quasi-Newton methods. 13.7 covers coordinate descent.
+- Labs B and C include corresponding derivations, experiments and checks. Modules 3, 5 and 11 retain their applications.
+
+## Chapter 01 · Awaiting learner review
+
+- [x] [From numbers to vectors](textbook/01-mathematical-foundations/01-from-numbers-to-vectors.md) drafted with ten exercises and a mastery checklist.
+- [x] [Worked solutions](solutions/01-mathematical-foundations/01-from-numbers-to-vectors.md) written.
+- [x] [Vector practice](notebooks/01-mathematical-foundations/01-vector-practice.ipynb) validated and executed from a fresh kernel. The notebook is saved without outputs for prediction-first practice.
+- [x] All eight Python blocks across the chapter and solutions ran in sequence. Python 3.12.15 and NumPy 2.5.5 reproduced the hand calculations and checked zero, nonfinite, extreme and mismatched inputs. The examples are deterministic.
+- [ ] Learner review of Chapter 01. Chapter 02 remains unstarted until this review.
 
 ## Module tracker
 
 | # | Module | Status | Notes |
 |---:|---|---|---|
-| 1 | Mathematical Foundations | Not started | Structure is ready; content begins after repository review |
+| 1 | Mathematical Foundations | Theory drafted | [Approved map](textbook/01-mathematical-foundations/00-module-map.md) · Chapter 01 only, awaiting review |
 | 2 | Generalization and Model Fitting | Not started | |
 | 3 | Linear and Logistic Models | Not started | |
 | 4 | Performance Estimation and Metrics | Not started | |
