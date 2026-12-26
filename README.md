@@ -31,4 +31,4 @@ The course is built around one objective: develop understanding that is intuitiv
 
 ## Current status
 
-The repository foundation and course specification are established. Module 1 content has not yet been written; see `progress.md`.
+Start with the [Module 1 map](textbook/01-mathematical-foundations/00-module-map.md). See the [progress tracker](progress.md) for chapter reviews and approvals.

@@ -38,7 +38,7 @@ The learner approved the audit and map. The original map named bias and variance
 - 12.5 and 13.6 cover subgradients and proximal operators. 13.5 covers Newton and quasi-Newton methods. 13.7 covers coordinate descent.
 - Labs B and C include corresponding derivations, experiments and checks. Modules 3, 5 and 11 retain their applications.
 
-## Chapter 01 · Revisions complete, awaiting approval
+## Chapter 01 · Approved
 
 - [x] [From numbers to vectors](textbook/01-mathematical-foundations/01-from-numbers-to-vectors.md) drafted with ten exercises and a mastery checklist.
 - [x] [Worked solutions](solutions/01-mathematical-foundations/01-from-numbers-to-vectors.md) written.
@@ -51,13 +51,22 @@ The learner approved the audit and map. The original map named bias and variance
 - [x] Ran all 11 code cells in a fresh kernel and inspected the rendered triangle and all six slider presets. All 15 tests passed, including seven geometry and layout checks. Rebuild the SVG and compatibility PNG by running [vector_figures.py](visualizations/01-mathematical-foundations/vector_figures.py) with Matplotlib. The slider also needs ipywidgets. Verified with Matplotlib 3.11.2 and ipywidgets 8.1.9.
 - [x] Applied the course media policy. Inspected the SVG in a rendered Markdown preview and the six notebook slider states. Verified state-specific alt text in the notebook image metadata. The PNG remains available for compatibility.
 - [x] Revalidated Chapter 01 on 2026-12-27 at `d3d1b27`. All 16 repository tests passed. The eight Python examples matched the notebook, and all 11 notebook code cells ran in a fresh kernel. Both diagram files and all six slider renders matched the previously inspected versions. The slider alt text matched each selected angle.
-- [ ] Learner approval of revised Chapter 01. Chapter 02 remains unstarted pending approval.
+- [x] Learner approved revised Chapter 01 and authorized Chapter 02 on 2026-12-27.
+
+## Chapter 02 · Linear maps and systems
+
+- [x] Confirmed scope against sections 2.1–2.5 of the approved module map.
+- [x] Reviewed [Chapter 02](textbook/01-mathematical-foundations/02-linear-maps-and-systems.md) against sections 2.1–2.5 and matched its twelve exercises to the [worked solutions](solutions/01-mathematical-foundations/02-linear-maps-and-systems.md).
+- [x] Ran all seven [practice notebook](notebooks/01-mathematical-foundations/02-linear-maps-and-systems.ipynb) code cells in a fresh kernel. The exact example retained rank 2 when rounding reduced the stored matrix to rank 1.
+- [x] Rendered and inspected the [area comparison](visualizations/01-mathematical-foundations/area-comparison.svg) in Markdown. Rebuild with [linear_maps.py](visualizations/01-mathematical-foundations/linear_maps.py). A static comparison keeps all three outcomes visible together.
+- [x] Verified the six textbook Python blocks and all 32 repository tests, including exact elimination, sensitivity, basis extension and diagram geometry.
+- [ ] Learner approval of Chapter 02. Chapter 03 remains unstarted.
 
 ## Module tracker
 
 | # | Module | Status | Notes |
 |---:|---|---|---|
-| 1 | Mathematical Foundations | Theory drafted | [Approved map](textbook/01-mathematical-foundations/00-module-map.md) · Chapter 01 revised, awaiting approval |
+| 1 | Mathematical Foundations | Theory drafted | [Approved map](textbook/01-mathematical-foundations/00-module-map.md) · Chapter 01 approved, Chapter 02 awaiting review |
 | 2 | Generalization and Model Fitting | Not started | |
 | 3 | Linear and Logistic Models | Not started | |
 | 4 | Performance Estimation and Metrics | Not started | |
