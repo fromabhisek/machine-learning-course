@@ -1,8 +1,8 @@
 # Module 11 — Probabilistic Models and Latent Variables
 
-[Roadmap](../../docs/course-roadmap.md) · [Module index](../../docs/module-index.md) · [Syllabus](../../docs/syllabus.md) · [Progress](../../progress.md)
+[Roadmap](../../docs/course-roadmap.md) · [Module index](../../docs/module-index.md) · [Syllabus](../../docs/syllabus.md) · [Coverage](../../docs/syllabus-coverage.md#module-11) · [Progress](../../progress.md)
 
-**Part IV · Working knowledge** · Planning map
+**Part IV · Working knowledge** · 5 hours in the original plan · Provisional
 
 ## Objective
 
@@ -12,25 +12,48 @@ Use probability models to classify observations and explain how unobserved varia
 
 01 — Use conditional distributions, likelihood and Gaussian calculations. 03 — Compare generative and discriminative fitting. 05 — Interpret uncertainty.
 
-## Syllabus coverage
-
-**Topics** — Bayes, conjugacy, Bayesian regression, Laplace approximation, Naive Bayes, mixtures, GMM, EM, ELBO, local optima, variational inference and mean-field.
-
-**Required practical work** — GMM EM and multinomial Naive Bayes.
-
 ## Provisional chapter sequence
 
-1. **Updating beliefs** — Apply Bayes' rule, conjugacy and Bayesian regression. Inspect the local Gaussian idea behind the Laplace approximation.
-2. **Conditional independence** — Derive multinomial Naive Bayes scores for count data.
-3. **Hidden membership** — Explain mixtures, Gaussian mixture models (GMMs) and expectation–maximization (EM) updates.
-4. **What the updates optimize** — Relate the evidence lower bound (ELBO) to EM and local optima.
-5. **Approximate inference** — Interpret variational inference and the restrictions of a mean-field approximation.
+### 01 Updating beliefs
+
+Follow the posterior through sequential updates. Distinguish uncertainty in a regression coefficient from uncertainty in a future observation.
+
+**Scope** — Bayes' rule in estimation; conjugate priors and sequential updating; Bayesian linear regression and the predictive distribution; the Laplace approximation.
+
+### 02 Conditional independence
+
+Contrast counts with presence indicators. Connect add-one smoothing to a symmetric Dirichlet prior for multinomial event probabilities.
+
+**Scope** — Naïve Bayes, multinomial and Bernoulli event models, and Laplace smoothing as a Dirichlet prior.
+
+### 03 Hidden membership
+
+Use a latent component label to move from mixtures to soft assignments.
+
+**Scope** — latent variable models; mixture distributions; Gaussian mixture models and soft assignment.
+
+### 04 What the updates optimize
+
+Derive expectation-maximization (EM) from the evidence lower bound (ELBO). Explain why monotonic improvement need not find the global optimum.
+
+**Scope** — expectation-maximization derived from the evidence lower bound; monotonic convergence and local optima.
+
+### 05 Approximate inference
+
+Interpret variational inference and the restrictions of a mean-field approximation.
+
+**Scope** — variational inference and the mean-field approximation.
 
 ## Practice and verification
 
-- **Implementation and experiment** — Implement multinomial Naive Bayes and GMM EM in a notebook. Compare text-count predictions with a library and repeat mixture fits from different initializations.
-- **Checks** — Check normalized probabilities, unseen counts with smoothing, nondecreasing likelihood for exact EM updates within tolerance and singular covariance handling. Compare mixture fits independently of component numbering.
-- **Visual plan** — Plot component contours on fixed data and a likelihood trace for each start. Show why similar final values can hide different assignments.
+- **P1** — Gaussian mixture EM implemented from scratch, with the evidence lower bound plotted per iteration.
+- **P2** — a multinomial Naïve Bayes text classifier.
+
+[Course implementation rules](../../docs/course-roadmap.md#implementation-rules) apply. Every from-scratch implementation must include an assertion against a reference library.
+
+- **Implementation and experiment** — Implement Gaussian mixture EM from scratch. Compute and plot the ELBO at a consistent point in every iteration. Fit a multinomial Naïve Bayes text classifier and compare its class probabilities with a library.
+- **Checks** — Check normalized probabilities, unseen counts with smoothing, nondecreasing ELBO and observed likelihood for exact EM updates within tolerance and singular covariance handling. Compare mixture fits independently of component numbering.
+- **Visual plan** — Plot component contours on fixed data and an ELBO trace by iteration for each start. Show why similar final values can hide different assignments.
 
 ## Exercises and deliverables
 

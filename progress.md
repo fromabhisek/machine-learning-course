@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-27
 
-[Course roadmap](docs/course-roadmap.md) · [Module index](docs/module-index.md) · [Syllabus](docs/syllabus.md)
+[Course roadmap](docs/course-roadmap.md) · [Module index](docs/module-index.md) · [Syllabus](docs/syllabus.md) · [Coverage table](docs/syllabus-coverage.md)
 
 ## Overall status
 
@@ -33,7 +33,7 @@ Last updated: 2026-12-27
 
 ## Module 1 · Follow-up coverage check
 
-The learner approved the audit and map. The original map named bias and variance and partially covered limit laws. The remaining requested details are now explicit at Deep depth. These entries track planned coverage, not completed lessons.
+The learner approved the audit and map. The first map named bias and variance and partially covered limit laws. The remaining requested details are now explicit at Deep depth. These entries track planned coverage, not completed lessons.
 
 - 9.3–9.5 cover estimator bias, variance and consistency, Markov, Chebyshev and Hoeffding inequalities, weak and strong laws of large numbers and the central limit theorem.
 - 9.6–9.8 cover bootstrap, exponential families, sufficient statistics, MAP estimation and conjugate priors.
@@ -67,7 +67,10 @@ The learner approved the audit and map. The original map named bias and variance
 ## Course architecture review
 
 - [x] Preserved the detailed Module 1 map and created provisional maps for Modules 2–16. Map creation records planning only. No later chapter has been drafted.
-- [x] Checked all 16 module names, depths, topic lists and practical requirements against the syllabus. Each map appears once in order in the roadmap, index, syllabus and tracker. All 217 links across 28 Markdown files and two notebooks resolved. All 32 repository tests passed.
+- [x] The first architecture audit checked all 16 modules against the condensed syllabus available at the time. Each map appears once in order in the roadmap, index, syllabus and tracker. All 217 links across 28 Markdown files and two notebooks resolved. All 32 repository tests passed.
+- [x] Compared the [original 63 lines](docs/syllabus-source.md) with the earlier syllabus, roadmap, index and all 16 maps. Restored the complete [canonical syllabus](docs/syllabus.md) and mapped the original topics and practical work in the [coverage table](docs/syllabus-coverage.md). These records describe planned coverage, not completed teaching.
+- [x] Restored the full Module 9 title and library-only boundary, the reference assertion rule and the practical distinctions in Modules 10–16. In Module 13 only k-means explicitly requires a from-scratch implementation. The original permits optional practice in Modules 14 and 15 and assigns none in Module 16.
+- [x] Verified all 63 original lines in order and all 254 coverage rows (212 topic clauses and 42 practical clauses, including optional and no-practical entries). Checked 590 links across 30 Markdown files and two notebooks. All 32 tests passed. Approved Chapters 01 and 02 are unchanged.
 - [ ] Learner approval of the high-level architecture. Detailed chapter development is paused. Chapter 03 remains unstarted.
 
 ## Module tracker
@@ -82,7 +85,7 @@ The learner approved the audit and map. The original map named bias and variance
 | 6 | [Experimental Design and Measurement Validity](textbook/06-experimental-design-and-measurement-validity/00-module-map.md) | Map created | Provisional sequence |
 | 7 | [Causal Inference and Mediation](textbook/07-causal-inference-and-mediation/00-module-map.md) | Map created | Provisional sequence |
 | 8 | [Distribution Shift and Robustness](textbook/08-distribution-shift-and-robustness/00-module-map.md) | Map created | Provisional sequence |
-| 9 | [Kernel Methods and SVM](textbook/09-kernel-methods-and-svm/00-module-map.md) | Map created | Provisional sequence |
+| 9 | [Kernel Methods and Support Vector Machines](textbook/09-kernel-methods-and-svm/00-module-map.md) | Map created | Provisional sequence |
 | 10 | [Trees and Ensembles](textbook/10-trees-and-ensembles/00-module-map.md) | Map created | Provisional sequence |
 | 11 | [Probabilistic Models and Latent Variables](textbook/11-probabilistic-models-and-latent-variables/00-module-map.md) | Map created | Provisional sequence |
 | 12 | [Dimensionality Reduction and Representation Analysis](textbook/12-dimensionality-reduction-and-representation-analysis/00-module-map.md) | Map created | Provisional sequence |

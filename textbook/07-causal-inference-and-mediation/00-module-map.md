@@ -1,8 +1,8 @@
 # Module 7 — Causal Inference and Mediation
 
-[Roadmap](../../docs/course-roadmap.md) · [Module index](../../docs/module-index.md) · [Syllabus](../../docs/syllabus.md) · [Progress](../../progress.md)
+[Roadmap](../../docs/course-roadmap.md) · [Module index](../../docs/module-index.md) · [Syllabus](../../docs/syllabus.md) · [Coverage](../../docs/syllabus-coverage.md#module-07) · [Progress](../../progress.md)
 
-**Part III · Deep** · Planning map
+**Part III · Deep** · 4 hours in the original plan · Provisional
 
 ## Objective
 
@@ -12,23 +12,47 @@ Decide whether an intervention or mediated effect can be identified from a propo
 
 01 — Condition and average over distributions. 06 — Define a contrast, population and measurement process before interpreting effects.
 
-## Syllabus coverage
-
-**Topics** — SCMs, DAGs, interventions, do-operator, confounding, backdoor/frontdoor, d-separation, colliders, Simpson's paradox, mediation, instruments, propensity scores and causal-discovery limits.
-
-**Required practical work** — confounding, collider and mediation simulations.
-
 ## Provisional chapter sequence
 
-1. **Causal models** — Translate structural causal models (SCMs) into directed acyclic graphs (DAGs). Distinguish conditioning from interventions using the do-operator.
-2. **Paths and selection** — Use d-separation to reason about confounding, colliders and Simpson's paradox.
-3. **Identification** — State and check the assumptions behind backdoor and frontdoor adjustment.
-4. **Alternative strategies** — Evaluate instruments and propensity scores, including overlap and unmeasured causes.
-5. **Mediation and limits** — Separate direct and indirect paths, state identifying assumptions and explain causal-discovery limits.
+### 01 Causal models
+
+Compare observations, controlled randomization and individual counterfactuals using structural equations and directed acyclic graphs.
+
+**Scope** — Association, intervention and counterfactual; structural causal models; graphs, interventions and the do-operator; randomized and controlled intervention.
+
+### 02 Paths and selection
+
+Use d-separation to evaluate a proposed adjustment set and show how conditioning on selection can open a path.
+
+**Scope** — confounding; colliders and selection bias; Simpson's paradox.
+
+### 03 Identification
+
+Apply the backdoor and frontdoor criteria to derive adjustment formulas under their respective assumptions.
+
+**Scope** — the backdoor and frontdoor criteria; adjustment formulas; d-separation as a tool for choosing an adjustment set.
+
+### 04 Alternative strategies
+
+Compare instrumental variables with propensity score matching. Check assumptions and overlap before interpreting either.
+
+**Scope** — instrumental variables; propensity scores and matching.
+
+### 05 Mediation and limits
+
+Decompose a total effect on a stated scale and explain why observational structure alone may not identify the paths.
+
+**Scope** — mediation analysis; direct, indirect and total effects; limits of causal discovery from observational data.
 
 ## Practice and verification
 
-- **Implementation and experiment** — In one simulation notebook generate a confounded comparison, a collider selection example and a mediation process. Implement interventions by replacing the relevant structural equation. Contrast observed, adjusted and simulated intervention effects.
+- **P1** — A simulated confounded dataset in which naive regression recovers the wrong effect and backdoor adjustment recovers the correct one.
+- **P2** — a collider simulation showing dependence induced by conditioning.
+- **P3** — a mediation simulation separating direct from indirect effect.
+
+[Course implementation rules](../../docs/course-roadmap.md#implementation-rules) apply. Every from-scratch implementation must include an assertion against a reference library.
+
+- **Implementation and experiment** — Simulate a known effect. Show how naive regression misses it and how backdoor adjustment recovers it within sampling uncertainty. Test for dependence before and after conditioning on a collider. In a separate mediation model estimate direct and indirect effects and check their sum on an additive scale.
 - **Checks** — Compare with exact small probability tables or known generating effects. Check that intervening removes dependence on the original assignment rule. Vary a violated assumption separately.
 - **Visual plan** — Draw each causal graph beside its intervention graph. Mark which arrows disappear and which paths conditioning opens or blocks.
 

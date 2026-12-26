@@ -1,8 +1,8 @@
 # Module 2 — Generalization and Model Fitting
 
-[Roadmap](../../docs/course-roadmap.md) · [Module index](../../docs/module-index.md) · [Syllabus](../../docs/syllabus.md) · [Progress](../../progress.md)
+[Roadmap](../../docs/course-roadmap.md) · [Module index](../../docs/module-index.md) · [Syllabus](../../docs/syllabus.md) · [Coverage](../../docs/syllabus-coverage.md#module-02) · [Progress](../../progress.md)
 
-**Part I · Deep** · Planning map
+**Part I · Deep** · 4 hours in the original plan · Provisional
 
 ## Objective
 
@@ -12,25 +12,49 @@ Choose a fitting procedure that can be justified on unseen data and explain why 
 
 01 — Compute expectations and sample averages, solve least squares and distinguish a fitted parameter from a population quantity.
 
-## Syllabus coverage
-
-**Topics** — learning as function estimation, ERM, loss, train/validation/test discipline, overfitting, capacity, bias–variance, regularization, structural risk, no-free-lunch and double descent.
-
-**Required practical work** — resampling curves, learning curves and regularization sweeps.
-
 ## Provisional chapter sequence
 
-1. **From functions to fitting** — Specify inputs, outputs and loss. Derive empirical risk minimization (ERM) as optimization of a sample average.
-2. **Which data may influence which decision?** — Separate training, validation and final testing before diagnosing overfitting.
-3. **Capacity and error** — Vary model flexibility and separate bias, variance and irreducible noise under squared loss.
-4. **Controlling complexity** — Compare regularization with selecting among model classes by structural risk.
-5. **Limits of the simple picture** — Examine the assumptions behind no-free-lunch arguments and when double descent can arise.
+### 01 From functions to fitting
+
+Specify what is observed and what is predicted. Use candidate elimination as background for understanding inductive bias. Connect loss properties to empirical risk minimization (ERM).
+
+**Scope** — Learning as function estimation; the supervised and unsupervised settings; hypothesis space and inductive bias; concept learning, version spaces and candidate elimination, as course background; empirical risk minimization; loss functions and their properties; discriminative and generative formulations.
+
+### 02 Which data may influence which decision?
+
+Protect the final test set and use training and validation error to distinguish underfitting from overfitting.
+
+**Scope** — training, validation and test discipline; overfitting and underfitting.
+
+### 03 Capacity and error
+
+Vary model flexibility and separate bias, variance and irreducible noise under squared loss.
+
+**Scope** — capacity and complexity; the bias–variance decomposition.
+
+### 04 Controlling complexity
+
+Compare penalty-based control with choosing among model classes by structural risk minimization.
+
+**Scope** — regularization; structural risk minimization.
+
+### 05 Limits of the simple picture
+
+Examine the assumptions behind no-free-lunch arguments and when double descent can arise.
+
+**Scope** — the no-free-lunch theorem; double descent.
 
 ## Practice and verification
 
-- **Implementation and experiment** — Use one notebook to generate repeated samples from a known function. Build resampling curves at fixed sample size, learning curves across training sizes and regularization sweeps at fixed capacity. Select on validation data before final testing.
+- **P1** — Bias–variance curves estimated by resampling.
+- **P2** — a learning curve over training-set size.
+- **P3** — a regularization sweep spanning underfitting to overfitting.
+
+[Course implementation rules](../../docs/course-roadmap.md#implementation-rules) apply. Every from-scratch implementation must include an assertion against a reference library.
+
+- **Implementation and experiment** — Resample from a known function at fixed input locations and estimate squared bias and variance separately across capacity. Change training size for the learning curve. Sweep the penalty far enough to exhibit both fitting regimes, reserving test data for final assessment.
 - **Checks** — Verify disjoint splits, a hand-computed loss and reproducible draws. Compare runs with shared data across settings. A second descent need not appear in every run.
-- **Visual plan** — Plot training and validation loss against size, capacity and penalty in separate panels. Keep the other settings fixed to distinguish their effects.
+- **Visual plan** — Plot resampled bias–variance curves, then training and validation loss against size, capacity and penalty in separate panels. Keep the other settings fixed to distinguish their effects.
 
 ## Exercises and deliverables
 

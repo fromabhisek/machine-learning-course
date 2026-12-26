@@ -1,8 +1,8 @@
 # Module 10 — Trees and Ensembles
 
-[Roadmap](../../docs/course-roadmap.md) · [Module index](../../docs/module-index.md) · [Syllabus](../../docs/syllabus.md) · [Progress](../../progress.md)
+[Roadmap](../../docs/course-roadmap.md) · [Module index](../../docs/module-index.md) · [Syllabus](../../docs/syllabus.md) · [Coverage](../../docs/syllabus-coverage.md#module-10) · [Progress](../../progress.md)
 
-**Part IV · Working knowledge** · Planning map
+**Part IV · Working knowledge** · 5 hours in the original plan · Provisional
 
 ## Objective
 
@@ -12,29 +12,54 @@ Trace a prediction from individual splits through an ensemble and compare predic
 
 02–04 — Use capacity, loss and held-out assessment. 06 — Design matched comparisons. 09 supplies a nonlinear baseline when useful.
 
-## Syllabus coverage
-
-**Topics** — tree partitions, entropy, information gain, Gini, ID3, CART, pruning, missing values, regression trees, bagging, OOB error, random forests, importance, AdaBoost, gradient boosting, XGBoost and stacking.
-
-**Required practical work** — CART and squared-loss boosting from scratch, benchmarking and importance comparison.
-
 ## Provisional chapter sequence
 
-1. **Splitting a feature space** — Connect tree partitions, entropy and information gain to ID3, then compare Gini impurity and classification and regression trees (CART).
-2. **Controlling a tree** — Examine regression trees, pruning and missing values.
-3. **Averaging trees** — Relate bagging, out-of-bag (OOB) error, random forests and feature importance.
-4. **Sequential correction** — Compare AdaBoost, gradient boosting and XGBoost, tracing the squared-loss case.
-5. **Combining predictions** — Explain stacking and protect the second model from in-sample predictions.
+### 01 Splitting a feature space
+
+Compare how gain ratio and impurity affect an axis-parallel split. Trace the different decisions of ID3 and CART.
+
+**Scope** — Tree representation and axis-parallel partitioning; entropy, information gain, gain ratio and the Gini index; ID3 and CART.
+
+### 02 Controlling a tree
+
+Inspect continuous thresholds and missing-value handling. Assess whether small changes to observations destabilize an interpretable tree.
+
+**Scope** — pruning; continuous attributes and missing values; regression trees; interpretability and instability.
+
+### 03 Averaging trees
+
+Relate bootstrap sampling to out-of-bag error. Explain the variance floor from correlated learners and the role of random feature subsets.
+
+**Scope** — Bagging and the bootstrap; out-of-bag error; variance reduction by averaging and the pairwise-correlation limit; random forests and random feature subsets; variable importance by impurity and by permutation.
+
+### 04 Sequential correction
+
+Contrast stagewise addition with functional gradient descent. Trace a squared-loss step and relate split gain and shrinkage to XGBoost tuning.
+
+**Scope** — AdaBoost as stagewise additive modelling; gradient boosting as functional gradient descent; the XGBoost objective, split gain and shrinkage; practical tuning.
+
+### 05 Combining predictions
+
+Explain stacking and protect the second model from in-sample predictions.
+
+**Scope** — stacking.
 
 ## Practice and verification
 
-- **Implementation and experiment** — Implement CART and squared-loss boosting from scratch. Use a notebook to benchmark against library models on identical splits and compare impurity and permutation importance with correlated features.
+- **P1** — CART implemented from scratch.
+- **P2** — gradient boosting for squared loss implemented from scratch.
+- **P3** — both benchmarked against scikit-learn and XGBoost on one tabular dataset.
+- **P4** — impurity importance compared with permutation importance.
+
+[Course implementation rules](../../docs/course-roadmap.md#implementation-rules) apply. Every from-scratch implementation must include an assertion against a reference library.
+
+- **Implementation and experiment** — Implement CART and squared-loss gradient boosting from scratch. Benchmark both against scikit-learn and XGBoost on one tabular dataset with common splits, metrics and tuning budgets. Compare impurity and permutation scores for the same features.
 - **Checks** — Verify a hand-selected split, constant targets, missing-value policy and one residual update. Check OOB membership and out-of-fold predictions for stacking.
 - **Visual plan** — Show how one split changes the partition and how successive fitted trees change residuals on fixed observations.
 
 ## Exercises and deliverables
 
-Compute candidate gains, inspect a pruning choice and explain one disagreement in feature rankings. Deliver tested code and a benchmark table with settings and limitations.
+Compute candidate gains, inspect a pruning choice and explain one disagreement in feature rankings. Deliver tested code and a benchmark table comparing both implementations with scikit-learn and XGBoost, including settings and limitations.
 
 ## Research connection
 
@@ -44,4 +69,4 @@ Do prompt length or formatting features predict a judge score through shortcuts?
 
 Contrast combining predictors with explaining a data distribution through hidden mixture membership.
 
-Previous · [Kernel Methods and SVM](../09-kernel-methods-and-svm/00-module-map.md) · Next · [Probabilistic Models and Latent Variables](../11-probabilistic-models-and-latent-variables/00-module-map.md)
+Previous · [Kernel Methods and Support Vector Machines](../09-kernel-methods-and-svm/00-module-map.md) · Next · [Probabilistic Models and Latent Variables](../11-probabilistic-models-and-latent-variables/00-module-map.md)

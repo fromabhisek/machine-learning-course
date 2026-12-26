@@ -1,26 +1,26 @@
 # Module index
 
-[Course roadmap](course-roadmap.md) · [Syllabus](syllabus.md) · [Progress tracker](../progress.md)
+[Course roadmap](course-roadmap.md) · [Syllabus](syllabus.md) · [Coverage table](syllabus-coverage.md) · [Progress tracker](../progress.md)
 
-Select a module to open its map. Read in numerical order. The outcome column describes what the learner should be able to defend or recognize. See the tracker for actual completion and approval.
+Select a module to open its map. Read in numerical order. The outcome column describes what the learner should be able to defend or recognize. The last column links to the full requirement list for that module. Time estimates are historical. See the tracker for actual completion and approval.
 
-| # | Part | Module map | Depth | Intended outcome |
-|---|---|---|---|---|
-| 01 | I | [Mathematical Foundations](../textbook/01-mathematical-foundations/00-module-map.md) | Deep | Defend a linear solve, a conditional sample and an optimization result. |
-| 02 | I | [Generalization and Model Fitting](../textbook/02-generalization-and-model-fitting/00-module-map.md) | Deep | Separate training fit from evidence of generalization. |
-| 03 | I | [Linear and Logistic Models](../textbook/03-linear-and-logistic-models/00-module-map.md) | Deep | Compare fitted models, penalties and probe interpretations. |
-| 04 | II | [Performance Estimation and Metrics](../textbook/04-performance-estimation-and-metrics/00-module-map.md) | Deep | Audit the evaluation split, metric and leakage risks. |
-| 05 | II | [Uncertainty, Calibration and Conformal Prediction](../textbook/05-uncertainty-calibration-and-conformal-prediction/00-module-map.md) | Deep | Distinguish uncertainty, probability calibration and set coverage. |
-| 06 | II | [Experimental Design and Measurement Validity](../textbook/06-experimental-design-and-measurement-validity/00-module-map.md) | Deep | Defend a comparison and validate its measurement process. |
-| 07 | III | [Causal Inference and Mediation](../textbook/07-causal-inference-and-mediation/00-module-map.md) | Deep | State what would identify a causal or mediated effect. |
-| 08 | III | [Distribution Shift and Robustness](../textbook/08-distribution-shift-and-robustness/00-module-map.md) | Deep | Test transfer of a performance claim under a change of distribution. |
-| 09 | IV | [Kernel Methods and SVM](../textbook/09-kernel-methods-and-svm/00-module-map.md) | Working knowledge | Explain which observations and settings determine a kernel decision. |
-| 10 | IV | [Trees and Ensembles](../textbook/10-trees-and-ensembles/00-module-map.md) | Working knowledge | Trace a tree ensemble and assess an importance claim. |
-| 11 | IV | [Probabilistic Models and Latent Variables](../textbook/11-probabilistic-models-and-latent-variables/00-module-map.md) | Working knowledge | Interpret posterior, mixture and approximate inference results. |
-| 12 | IV | [Dimensionality Reduction and Representation Analysis](../textbook/12-dimensionality-reduction-and-representation-analysis/00-module-map.md) | Working knowledge | Measure which relationships a representation preserves. |
-| 13 | IV | [Clustering](../textbook/13-clustering/00-module-map.md) | Working knowledge | Defend a partition against competing definitions of a cluster. |
-| 14 | V | [Statistical Learning Theory](../textbook/14-statistical-learning-theory/00-module-map.md) | Recognize | Identify the assumptions and reach of a learning guarantee. |
-| 15 | V | [Probabilistic Graphical Models](../textbook/15-probabilistic-graphical-models/00-module-map.md) | Recognize | Match a graphical representation to its inference question. |
-| 16 | V | [Learning Beyond Full Supervision](../textbook/16-learning-beyond-full-supervision/00-module-map.md) | Recognize | Identify supervision sources and their failure modes. |
+| # | Part | Module map | Depth | Intended outcome | Original time | Practical work |
+|---|---|---|---|---|---|---|
+| 01 | I | [Mathematical Foundations](../textbook/01-mathematical-foundations/00-module-map.md) | Deep | Defend a linear solve, a conditional sample and an optimization result. | 6 hours | [Conditioning comparison, one convergence plot for three methods and a Gaussian sampling check](syllabus-coverage.md#module-01) |
+| 02 | I | [Generalization and Model Fitting](../textbook/02-generalization-and-model-fitting/00-module-map.md) | Deep | Separate training fit from evidence of generalization. | 4 hours | [Resampled bias–variance curves, a learning curve and a penalty sweep](syllabus-coverage.md#module-02) |
+| 03 | I | [Linear and Logistic Models](../textbook/03-linear-and-logistic-models/00-module-map.md) | Deep | Compare fitted models, penalties and probe interpretations. | 4 hours | [Ridge, Lasso coordinate descent, logistic gradient descent and a probe on pre-computed embeddings](syllabus-coverage.md#module-03) |
+| 04 | II | [Performance Estimation and Metrics](../textbook/04-performance-estimation-and-metrics/00-module-map.md) | Deep | Audit the evaluation split, metric and leakage risks. | 4 hours | [Direct k-fold and nested evaluation, raw-score ROC and PR curves, leakage inflation](syllabus-coverage.md#module-04) |
+| 05 | II | [Uncertainty, Calibration and Conformal Prediction](../textbook/05-uncertainty-calibration-and-conformal-prediction/00-module-map.md) | Deep | Distinguish uncertainty, probability calibration and set coverage. | 4 hours | [Three binomial intervals, a bootstrap interval, temperature reliability diagrams and split conformal coverage](syllabus-coverage.md#module-05) |
+| 06 | II | [Experimental Design and Measurement Validity](../textbook/06-experimental-design-and-measurement-validity/00-module-map.md) | Deep | Defend a comparison and validate its measurement process. | 4 hours | [Seeded harness, paired significance test and two-annotator kappa](syllabus-coverage.md#module-06) |
+| 07 | III | [Causal Inference and Mediation](../textbook/07-causal-inference-and-mediation/00-module-map.md) | Deep | State what would identify a causal or mediated effect. | 4 hours | [Confounding and adjustment, collider conditioning and mediation simulations](syllabus-coverage.md#module-07) |
+| 08 | III | [Distribution Shift and Robustness](../textbook/08-distribution-shift-and-robustness/00-module-map.md) | Deep | Test transfer of a performance claim under a change of distribution. | 4 hours | [Shifted evaluation, weighting correction and a linear classifier’s accuracy drop under an L∞ bound](syllabus-coverage.md#module-08) |
+| 09 | IV | [Kernel Methods and Support Vector Machines](../textbook/09-kernel-methods-and-svm/00-module-map.md) | Working knowledge | Explain which observations and settings determine a kernel decision. | 4 hours | [Library only — inspect scikit-learn dual coefficients, support vectors, C and kernel width](syllabus-coverage.md#module-09) |
+| 10 | IV | [Trees and Ensembles](../textbook/10-trees-and-ensembles/00-module-map.md) | Working knowledge | Trace a tree ensemble and assess an importance claim. | 5 hours | [From-scratch CART and squared-loss boosting, scikit-learn and XGBoost benchmarks, two importance measures](syllabus-coverage.md#module-10) |
+| 11 | IV | [Probabilistic Models and Latent Variables](../textbook/11-probabilistic-models-and-latent-variables/00-module-map.md) | Working knowledge | Interpret posterior, mixture and approximate inference results. | 5 hours | [From-scratch Gaussian mixture EM with an ELBO trace and a multinomial Naïve Bayes text classifier](syllabus-coverage.md#module-11) |
+| 12 | IV | [Dimensionality Reduction and Representation Analysis](../textbook/12-dimensionality-reduction-and-representation-analysis/00-module-map.md) | Working knowledge | Measure which relationships a representation preserves. | 4 hours | [Two PCA implementations, random projection distances and library-only t-SNE and UMAP comparison](syllabus-coverage.md#module-12) |
+| 13 | IV | [Clustering](../textbook/13-clustering/00-module-map.md) | Working knowledge | Defend a partition against competing definitions of a cluster. | 2 hours | [From-scratch k-means, small-graph eigenvectors and scikit-learn clustering comparisons](syllabus-coverage.md#module-13) |
+| 14 | V | [Statistical Learning Theory](../textbook/14-statistical-learning-theory/00-module-map.md) | Recognize | Identify the assumptions and reach of a learning guarantee. | 3 hours | [Optional only — random-label estimate of Rademacher complexity](syllabus-coverage.md#module-14) |
+| 15 | V | [Probabilistic Graphical Models](../textbook/15-probabilistic-graphical-models/00-module-map.md) | Recognize | Match a graphical representation to its inference question. | 2 hours | [Optional for examination — hidden Markov inference checked against enumeration](syllabus-coverage.md#module-15) |
+| 16 | V | [Learning Beyond Full Supervision](../textbook/16-learning-beyond-full-supervision/00-module-map.md) | Recognize | Identify supervision sources and their failure modes. | 1 hour | [None](syllabus-coverage.md#module-16) |
 
 The [course charter](course-charter.md) defines mastery at each depth. The [technical standards](technical-standards.md) specify how to verify work and when to stop for learner review.

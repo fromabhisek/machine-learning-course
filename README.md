@@ -31,7 +31,7 @@ The course is built around one objective: develop understanding that is intuitiv
 
 ## Course navigation
 
-Use the [course roadmap](docs/course-roadmap.md) to see how the five parts build on each other. The [module index](docs/module-index.md) links all 16 maps and summarizes their intended outcomes. The [syllabus](docs/syllabus.md) defines required topics and practical work.
+Use the [course roadmap](docs/course-roadmap.md) to see how the five parts build on each other. The [module index](docs/module-index.md) links all 16 maps and summarizes their intended outcomes. The [syllabus](docs/syllabus.md) defines required topics and practical work. The [coverage table](docs/syllabus-coverage.md) connects each original requirement to its teaching location.
 
 ## Current status
 
