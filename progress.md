@@ -17,7 +17,7 @@ Last updated: 2026-12-26
 - [ ] Module 1 reviewed
 - [ ] Module 1 notebooks completed
 - [ ] Module 1 exercises and solutions completed
-- [ ] Module 1 PDF exported
+- [ ] Optional PDF export (not required)
 
 ## Module tracker
 

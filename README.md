@@ -9,7 +9,7 @@ The course is built around one objective: develop understanding that is intuitiv
 - English only.
 - Markdown is the canonical source of theory.
 - Jupyter notebooks contain executable implementations, experiments and visualizations.
-- PDFs are clean reading exports of finalized Markdown material.
+- PDFs are not required; Markdown is the primary reading format and can be viewed directly in VS Code.
 - Modules are studied sequentially, one after another.
 - No fixed timeline is imposed; the learner controls the pace.
 - Quality, correctness, clarity and mastery take priority over speed.

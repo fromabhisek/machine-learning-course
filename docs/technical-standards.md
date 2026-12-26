@@ -38,6 +38,6 @@ notebooks/NN-topic/
 
 The exact chapter split will follow the concepts and dependencies; it will not be forced to match a fixed number of files.
 
-## Export policy
+## Reading-format policy
 
-Markdown remains authoritative. PDFs are produced only after the relevant Markdown is reviewed, so the PDF cannot silently become a divergent version of the course.
+Markdown remains the authoritative and sufficient reading format. The material will be written for comfortable viewing in VS Code's Markdown preview. PDFs are optional and will not be generated unless they become useful later.
