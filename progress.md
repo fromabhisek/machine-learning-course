@@ -2,6 +2,8 @@
 
 Last updated: 2026-12-27
 
+[Course roadmap](docs/course-roadmap.md) · [Module index](docs/module-index.md) · [Syllabus](docs/syllabus.md)
+
 ## Overall status
 
 - [x] Local Git repository created
@@ -60,28 +62,34 @@ The learner approved the audit and map. The original map named bias and variance
 - [x] Ran all seven [practice notebook](notebooks/01-mathematical-foundations/02-linear-maps-and-systems.ipynb) code cells in a fresh kernel. The exact example retained rank 2 when rounding reduced the stored matrix to rank 1.
 - [x] Rendered and inspected the [area comparison](visualizations/01-mathematical-foundations/area-comparison.svg) in Markdown. Rebuild with [linear_maps.py](visualizations/01-mathematical-foundations/linear_maps.py). A static comparison keeps all three outcomes visible together.
 - [x] Verified the six textbook Python blocks and all 32 repository tests, including exact elimination, sensitivity, basis extension and diagram geometry.
-- [ ] Learner approval of Chapter 02. Chapter 03 remains unstarted.
+- [x] Learner approved Chapter 02 on 2026-12-27.
+
+## Course architecture review
+
+- [x] Preserved the detailed Module 1 map and created provisional maps for Modules 2–16. Map creation records planning only. No later chapter has been drafted.
+- [x] Checked all 16 module names, depths, topic lists and practical requirements against the syllabus. Each map appears once in order in the roadmap, index, syllabus and tracker. All 217 links across 28 Markdown files and two notebooks resolved. All 32 repository tests passed.
+- [ ] Learner approval of the high-level architecture. Detailed chapter development is paused. Chapter 03 remains unstarted.
 
 ## Module tracker
 
 | # | Module | Status | Notes |
 |---:|---|---|---|
-| 1 | Mathematical Foundations | Theory drafted | [Approved map](textbook/01-mathematical-foundations/00-module-map.md) · Chapter 01 approved, Chapter 02 awaiting review |
-| 2 | Generalization and Model Fitting | Not started | |
-| 3 | Linear and Logistic Models | Not started | |
-| 4 | Performance Estimation and Metrics | Not started | |
-| 5 | Uncertainty, Calibration and Conformal Prediction | Not started | |
-| 6 | Experimental Design and Measurement Validity | Not started | |
-| 7 | Causal Inference and Mediation | Not started | |
-| 8 | Distribution Shift and Robustness | Not started | |
-| 9 | Kernel Methods and Support Vector Machines | Not started | |
-| 10 | Trees and Ensembles | Not started | |
-| 11 | Probabilistic Models and Latent Variables | Not started | |
-| 12 | Dimensionality Reduction and Representation Analysis | Not started | |
-| 13 | Clustering | Not started | |
-| 14 | Statistical Learning Theory | Not started | |
-| 15 | Probabilistic Graphical Models | Not started | |
-| 16 | Learning Beyond Full Supervision | Not started | |
+| 1 | [Mathematical Foundations](textbook/01-mathematical-foundations/00-module-map.md) | Theory drafted | Chapters 01 and 02 approved. Chapter 03 paused. |
+| 2 | [Generalization and Model Fitting](textbook/02-generalization-and-model-fitting/00-module-map.md) | Map created | Provisional sequence |
+| 3 | [Linear and Logistic Models](textbook/03-linear-and-logistic-models/00-module-map.md) | Map created | Provisional sequence |
+| 4 | [Performance Estimation and Metrics](textbook/04-performance-estimation-and-metrics/00-module-map.md) | Map created | Provisional sequence |
+| 5 | [Uncertainty, Calibration and Conformal Prediction](textbook/05-uncertainty-calibration-and-conformal-prediction/00-module-map.md) | Map created | Provisional sequence |
+| 6 | [Experimental Design and Measurement Validity](textbook/06-experimental-design-and-measurement-validity/00-module-map.md) | Map created | Provisional sequence |
+| 7 | [Causal Inference and Mediation](textbook/07-causal-inference-and-mediation/00-module-map.md) | Map created | Provisional sequence |
+| 8 | [Distribution Shift and Robustness](textbook/08-distribution-shift-and-robustness/00-module-map.md) | Map created | Provisional sequence |
+| 9 | [Kernel Methods and SVM](textbook/09-kernel-methods-and-svm/00-module-map.md) | Map created | Provisional sequence |
+| 10 | [Trees and Ensembles](textbook/10-trees-and-ensembles/00-module-map.md) | Map created | Provisional sequence |
+| 11 | [Probabilistic Models and Latent Variables](textbook/11-probabilistic-models-and-latent-variables/00-module-map.md) | Map created | Provisional sequence |
+| 12 | [Dimensionality Reduction and Representation Analysis](textbook/12-dimensionality-reduction-and-representation-analysis/00-module-map.md) | Map created | Provisional sequence |
+| 13 | [Clustering](textbook/13-clustering/00-module-map.md) | Map created | Provisional sequence |
+| 14 | [Statistical Learning Theory](textbook/14-statistical-learning-theory/00-module-map.md) | Map created | Provisional sequence |
+| 15 | [Probabilistic Graphical Models](textbook/15-probabilistic-graphical-models/00-module-map.md) | Map created | Provisional sequence |
+| 16 | [Learning Beyond Full Supervision](textbook/16-learning-beyond-full-supervision/00-module-map.md) | Map created | Provisional sequence |
 
 ## Progress states
 

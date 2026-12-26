@@ -29,6 +29,10 @@ The course is built around one objective: develop understanding that is intuitiv
 - `datasets/` — small, documented datasets used by the course
 - `tests/` — correctness and regression tests
 
+## Course navigation
+
+Use the [course roadmap](docs/course-roadmap.md) to see how the five parts build on each other. The [module index](docs/module-index.md) links all 16 maps and summarizes their intended outcomes. The [syllabus](docs/syllabus.md) defines required topics and practical work.
+
 ## Current status
 
 Start with the [Module 1 map](textbook/01-mathematical-foundations/00-module-map.md). See the [progress tracker](progress.md) for chapter reviews and approvals.

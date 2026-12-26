@@ -1,5 +1,7 @@
 # Module 1 — Mathematical Foundations
 
+[Roadmap](../../docs/course-roadmap.md) · [Module index](../../docs/module-index.md) · [Syllabus](../../docs/syllabus.md) · [Progress](../../progress.md)
+
 **Approved sequence · Deep · Expanded coverage after review**
 
 By the end, you should be able to defend three decisions on unfamiliar data. Which least-squares solution can you trust? What does observing one variable tell you about another? How can you tell whether an optimization algorithm has found a valid solution?
@@ -139,3 +141,5 @@ Use a fresh synthetic dataset with repeated prompt families, nearly redundant re
 Advance once the learner can derive, compute, implement, diagnose and explain each strand independently and transfer it to this new setting. Revisit 03–05 for unstable solves, 06–10 for unsupported uncertainty claims and 11–14 for invalid convergence claims.
 
 Module 2 asks whether a fitted objective transfers to new data. Module 3 develops statistical models and probes. Modules 4–6 formalize evaluation, calibration and experimental design. Later applications include causal interpretation and robustness (7–8), constrained margins (9), probabilistic models (11) and representation geometry (12). Those applications retain their own syllabus depths.
+
+Next · [Generalization and Model Fitting](../02-generalization-and-model-fitting/00-module-map.md)
