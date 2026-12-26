@@ -50,6 +50,7 @@ The learner approved the audit and map. The original map named bias and variance
 - [x] Replaced the text sketch with an [equal-scale triangle](visualizations/01-mathematical-foundations/vector-length.svg) to distinguish coordinate sum from direct length. The notebook slider isolates how angle changes cosine and tip distance. Both explanations work without graphics.
 - [x] Ran all 11 code cells in a fresh kernel and inspected the rendered triangle and all six slider presets. All 15 tests passed, including seven geometry and layout checks. Rebuild the SVG and compatibility PNG by running [vector_figures.py](visualizations/01-mathematical-foundations/vector_figures.py) with Matplotlib. The slider also needs ipywidgets. Verified with Matplotlib 3.11.2 and ipywidgets 8.1.9.
 - [x] Applied the course media policy. Inspected the SVG in a rendered Markdown preview and the six notebook slider states. Verified state-specific alt text in the notebook image metadata. The PNG remains available for compatibility.
+- [x] Revalidated Chapter 01 on 2026-12-27 at `d3d1b27`. All 16 repository tests passed. The eight Python examples matched the notebook, and all 11 notebook code cells ran in a fresh kernel. Both diagram files and all six slider renders matched the previously inspected versions. The slider alt text matched each selected angle.
 - [ ] Learner approval of revised Chapter 01. Chapter 02 remains unstarted pending approval.
 
 ## Module tracker
