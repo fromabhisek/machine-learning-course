@@ -4,9 +4,9 @@
 
 **Opening question.** Two systems improve by the same average amount. Did they improve in the same way?
 
-Imagine you evaluate short and long prompts separately. The entries below are changes in the percentage of answers judged correct. A change from 60% to 63% is **3 percentage points**. We use the same two sets of prompts for each system and give the sets equal weight.
+Imagine you evaluate short and long prompts separately. The entries below are changes in the percentage of answers judged correct. A change from 60% to 63% is **3 percentage points** (pp). We use the same two sets of prompts for each system and give the sets equal weight.
 
-| System | Short prompts | Long prompts | Average change |
+| System | Short prompts (pp) | Long prompts (pp) | Average change (pp) |
 |---|---:|---:|---:|
 | A | +3 | +4 | +3.5 |
 | B | +4 | +3 | +3.5 |
@@ -15,6 +15,18 @@ Imagine you evaluate short and long prompts separately. The entries below are ch
 Cover the last column. Which system has the same pattern of changes as A, scaled up? Which has the same average? Of B and C, which lies closer to A if we measure straight-line distance?
 
 Keep those three questions separate. By the end you will be able to choose a measurement for each, derive it, compute it by hand and check it in Python. All data in this chapter are invented for arithmetic practice.
+
+## Learning objectives
+
+By the end of this chapter you can
+
+- Represent measurements as a vector with ordered, labelled coordinates.
+- Add, subtract and scale vectors by hand and in Python.
+- Choose and calculate a norm, distance, dot product or cosine similarity for a given question.
+- Normalize a nonzero vector and explain which information is lost.
+- Prove the Cauchy–Schwarz and triangle inequalities and identify when equality holds.
+- Diagnose numerical failures from overflow, underflow and nonfinite inputs.
+- Explain why similarity scores alone cannot establish how a model reasons or behaves.
 
 ## Build Your Mental Model
 
@@ -67,6 +79,8 @@ m(a)=\frac{1}{d}\sum_{i=1}^{d}a_i=\frac{3+4}{2}=3.5.
 $$
 
 The same input always produces the same mean. Different inputs can also give that mean. Once you keep only 3.5, you cannot tell whether the original was A or B.
+
+> **Pause 1.** Write down a third pair with mean 3.5. What would you need to record to distinguish it from A and B?
 
 **Python translation.** You can follow every calculation on paper. To run the examples, use a Python 3 notebook and execute the code blocks in order. A cell is one group of instructions. In Jupyter, Shift+Enter runs the selected cell.
 
@@ -163,20 +177,11 @@ Here $\sum_i$ runs over all coordinates. For example $a\cdot(2b-a)=a\cdot(5,2)=2
 
 ### Why square, add and take a square root?
 
-Hold A fixed. Compare two perpendicular changes with the direct arrow connecting the same endpoints. Both axes use the same unit.
+**Figure 1 · Why the length is 5 even though the coordinates add to 7.** Hold the origin and A fixed. The two perpendicular legs show the changes on separate prompt groups. The direct arrow measures the length of their combined displacement. One grid step on either axis means one percentage point.
 
-```text
-long
-  4 |            A (3,4)
-    |          / |
-    |        /   | 4
-    |      /     |
-    |    /       |
-  0 O------------+---- short
-    0            3
-```
+![A right triangle from the origin to (3, 0) to A at (3, 4). The arrow from the origin to A has length 5.](../../visualizations/01-mathematical-foundations/vector-length.png)
 
-The drawing is schematic. The horizontal leg has length 3 and the vertical leg has length 4. To see why the diagonal length $r$ satisfies $r^2=3^2+4^2$, take four identical right triangles with legs $p,q$. Arrange one at each corner of a square of side $p+q$, alternating the legs along each side. Their diagonals enclose a square of side $r$ because the two acute angles of a right triangle add to a right angle. Subtract the four triangular areas from the large square.
+Starting at the origin, go 3 units right, then 4 up to A. To see why the diagonal length $r$ satisfies $r^2=3^2+4^2$, take four identical right triangles with legs $p,q$. Arrange one at each corner of a square of side $p+q$, alternating the legs along each side. Their diagonals enclose a square of side $r$ because the two acute angles of a right triangle add to a right angle. Subtract the four triangular areas from the large square.
 
 $$
 r^2=(p+q)^2-4\frac{pq}{2}=p^2+2pq+q^2-2pq=p^2+q^2.
@@ -189,6 +194,8 @@ $$
 $$
 
 Every squared term is nonnegative. Their sum is zero exactly when every coordinate is zero. Also $\|sx\|_2=\sqrt{s^2\sum_i x_i^2}=|s|\|x\|_2$, where $|s|$ is the distance of a number from zero. Thus $-2a$ has length 10 even though it points backwards. We abbreviate this norm as $\|x\|$ below.
+
+> **Pause 2.** Both A and B have length 5. Sketch their endpoints. Where should an arrow measuring the change from A to B start and end?
 
 **Distance** is the length of the displacement. Subtract the starting coordinates from the destination coordinates before measuring.
 
@@ -282,6 +289,8 @@ assert length(a) <= length([3, 0]) + length([0, 4])
 A **unit vector** has length one. To obtain the direction of $x\ne 0$, scale it by $1/\|x\|$. The scaling rule proves that the result $\hat{x}=x/\|x\|$ has length $\|x\|/\|x\|=1$. This operation is called **normalization** here.
 
 For A we obtain $(3/5,4/5)$. C gives $(6/10,8/10)$, exactly the same pair. If preserving the amount of improvement matters, keep the original length too. You can recover $x$ by multiplying $\hat{x}$ by $\|x\|$.
+
+> **Pause 3.** Suppose you keep only the normalized vectors for A and C. Can you still tell which system improved more? Which single number would you save alongside each vector?
 
 ### Why does an angle appear?
 
@@ -380,10 +389,12 @@ The loop examples assume finite real entries of moderate size. A computer stores
 
 For a nonzero vector, let $m$ be its largest absolute entry. Then $x=m(x/m)$ and the scaling rule gives $\|x\|=m\|x/m\|$. The largest scaled coordinate now has absolute value 1. For $(3,4)$ this gives $4\sqrt{(3/4)^2+1}=5$. For the zero vector return zero before division.
 
+`scaled_length` accepts a nonempty sequence of finite real coordinates. `math.isfinite` rejects both infinities and NaN (“not a number”). `all` requires every coordinate to pass. Check before finding the maximum so a value like `[0, math.nan]` cannot be mistaken for a zero vector.
+
 ```python
 def scaled_length(x):
-    if len(x) == 0:
-        raise ValueError("Empty input")
+    if len(x) == 0 or not all(math.isfinite(xi) for xi in x):
+        raise ValueError("Expected a nonempty vector of finite coordinates")
     m = max(abs(xi) for xi in x)
     if m == 0:
         return 0.0
@@ -395,13 +406,13 @@ for value in [1e200, 1e-200]:
     assert math.isclose(scaled_length([value]), math.hypot(value))
 ```
 
-`1e200` means $10^{200}$. `abs` takes absolute value and `max` selects the largest result. `math.hypot` is a library reference for Euclidean length. Scaling protects the intermediate squares. The final length can still exceed the available range. Reject missing or infinite data before processing. Nearly cancelling positive and negative dot-product terms can also lose precision.
+`1e200` means $10^{200}$. `abs` takes absolute value and `max` selects the largest result. `math.hypot` is a library reference for Euclidean length. Scaling protects the intermediate squares. The final length can still exceed the available range. Nearly cancelling positive and negative dot-product terms can also lose precision.
 
-In the [practice notebook](../../notebooks/01-mathematical-foundations/01-vector-practice.ipynb), change a scale factor, reverse a direction and compare direct and scaled calculations. Predict each change before running the cell.
+In the [practice notebook](../../notebooks/01-mathematical-foundations/01-vector-practice.ipynb), change a scale factor, reverse a direction and compare direct and scaled calculations. Predict each change before running the cell. The angle slider isolates direction by keeping both lengths at one. As the angle increases from $0^\circ$ to $180^\circ$, cosine falls from 1 to $-1$ and the distance between the tips grows from 0 to 2. At $90^\circ$ the distance is $\sqrt{2}$.
 
 ## 1.6 · Return to the research question
 
-| Comparison with A | Mean change of candidate | Dot product with A | Distance from A | Cosine with A |
+| Comparison with A | Mean change (pp) | Dot product with A (pp²) | Distance from A (pp) | Cosine (unitless) |
 |---|---:|---:|---:|---:|
 | B | 3.5 | 24 | $\sqrt{2}$ | 0.96 |
 | C | 7 | 50 | 5 | 1 |
@@ -411,6 +422,12 @@ B ties A on the equally weighted average and is closer in raw coordinates. C pre
 A language model can also represent a piece of text by a list of numbers called an **embedding**. Unlike the two labelled prompt groups, individual coordinates may have no simple human interpretation. Compare vectors in a shared coordinate system. Even a cosine of 1 establishes only positive proportionality for nonzero vectors. It cannot establish identical reasoning or safe behavior.
 
 **Measurement check.** If one file gives the short score in fractions and the long score in percentage points, A becomes $(0.03,4)$. Its direction changes because only one coordinate was rescaled. Normalizing the whole vector cannot undo a unit mismatch. Check labels and measurement units before choosing a geometry. With real prompts, also ask how many examples produced each rate and whether the same prompts were reused. The arithmetic alone says nothing about uncertainty.
+
+### Scope and limitations
+
+We treat embeddings as given. How models learn them and how to test whether cosine tracks similarity in meaning are outside this chapter. A high cosine alone gives no semantic guarantee.
+
+Three further topics need separate study. **High-dimensional concentration** describes how quantities such as distances can cluster tightly under certain assumptions as dimensions increase. **Metric learning** uses data to learn a distance rule. **Representation anisotropy** means embeddings favor some directions over others, which can raise the baseline cosine even for unrelated texts.
 
 ## Exercises
 

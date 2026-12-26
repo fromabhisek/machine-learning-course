@@ -41,7 +41,7 @@ Take query $(1,0)$ and candidates $(2,2)$ and $(1,0)$. Dot products are 2 and 1.
 
 ## 8 · Defensive checks
 
-For `[1,2]` and `[1]`, a zipped loop yields 1 despite an unmatched entry. Reject the pair before computing. For `[0,0]`, reject the direction calculation. For `[1e200]`, naive squaring gives infinity. Even a product of two finite lengths may overflow. Scale each input before computing its unit direction. This code uses the chapter's `math`, `length` and `dot` definitions.
+For `[1,2]` and `[1]`, a zipped loop yields 1 despite an unmatched entry. Reject the pair before computing. For `[0,0]`, `scaled_length` returns zero, but `direction` must reject the input because division by zero is undefined. For `[1e200]`, naive squaring gives infinity. Even a product of two finite lengths may overflow. Scale each input before computing its unit direction. This code uses the chapter's `math`, `length` and `dot` definitions.
 
 ```python
 def direction(x):

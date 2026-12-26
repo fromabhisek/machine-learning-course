@@ -38,19 +38,24 @@ The learner approved the audit and map. The original map named bias and variance
 - 12.5 and 13.6 cover subgradients and proximal operators. 13.5 covers Newton and quasi-Newton methods. 13.7 covers coordinate descent.
 - Labs B and C include corresponding derivations, experiments and checks. Modules 3, 5 and 11 retain their applications.
 
-## Chapter 01 · Awaiting learner review
+## Chapter 01 · Revisions complete, awaiting approval
 
 - [x] [From numbers to vectors](textbook/01-mathematical-foundations/01-from-numbers-to-vectors.md) drafted with ten exercises and a mastery checklist.
 - [x] [Worked solutions](solutions/01-mathematical-foundations/01-from-numbers-to-vectors.md) written.
 - [x] [Vector practice](notebooks/01-mathematical-foundations/01-vector-practice.ipynb) validated and executed from a fresh kernel. The notebook is saved without outputs for prediction-first practice.
 - [x] All eight Python blocks across the chapter and solutions ran in sequence. Python 3.12.15 and NumPy 2.5.5 reproduced the hand calculations and checked zero, nonfinite, extreme and mismatched inputs. The examples are deterministic.
-- [ ] Learner review of Chapter 01. Chapter 02 remains unstarted until this review.
+- [x] Completed learner-review revisions. Added learning objectives, three pause points and scope limits. Aligned the chapter, notebook and worked solution on finite inputs and zero vectors.
+- [x] Before the visual review, verified eight regression tests, ten notebook code cells in a fresh kernel, eight Python blocks and the Markdown links. The tests cover empty input, NaN, both infinities, zero, ordinary, very large and very small finite vectors.
+- [x] Reviewed the four tables. The opening and closing tables distinguish averages from geometric comparisons and now label their units. The arithmetic and glossary tables pair unfamiliar notation with a calculation or quick check.
+- [x] Replaced the text sketch with an [equal-scale triangle](visualizations/01-mathematical-foundations/vector-length.png) to distinguish coordinate sum from direct length. The notebook slider isolates how angle changes cosine and tip distance. Both explanations work without graphics.
+- [x] Ran all 11 code cells in a fresh kernel and inspected the rendered triangle and all six slider presets. All 15 tests passed, including seven geometry and layout checks. Rebuild the PNG by running [vector_figures.py](visualizations/01-mathematical-foundations/vector_figures.py) with Matplotlib. The slider also needs ipywidgets. Verified with Matplotlib 3.11.2 and ipywidgets 8.1.9.
+- [ ] Learner approval of revised Chapter 01. Chapter 02 remains unstarted pending approval.
 
 ## Module tracker
 
 | # | Module | Status | Notes |
 |---:|---|---|---|
-| 1 | Mathematical Foundations | Theory drafted | [Approved map](textbook/01-mathematical-foundations/00-module-map.md) · Chapter 01 only, awaiting review |
+| 1 | Mathematical Foundations | Theory drafted | [Approved map](textbook/01-mathematical-foundations/00-module-map.md) · Chapter 01 revised, awaiting approval |
 | 2 | Generalization and Model Fitting | Not started | |
 | 3 | Linear and Logistic Models | Not started | |
 | 4 | Performance Estimation and Metrics | Not started | |
