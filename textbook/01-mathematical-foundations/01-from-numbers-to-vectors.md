@@ -179,7 +179,7 @@ Here $\sum_i$ runs over all coordinates. For example $a\cdot(2b-a)=a\cdot(5,2)=2
 
 **Figure 1 · Why the length is 5 even though the coordinates add to 7.** Hold the origin and A fixed. The two perpendicular legs show the changes on separate prompt groups. The direct arrow measures the length of their combined displacement. One grid step on either axis means one percentage point.
 
-![A right triangle from the origin to (3, 0) to A at (3, 4). The arrow from the origin to A has length 5.](../../visualizations/01-mathematical-foundations/vector-length.png)
+![A right triangle from the origin to (3, 0) to A at (3, 4). The arrow from the origin to A has length 5.](../../visualizations/01-mathematical-foundations/vector-length.svg)
 
 Starting at the origin, go 3 units right, then 4 up to A. To see why the diagonal length $r$ satisfies $r^2=3^2+4^2$, take four identical right triangles with legs $p,q$. Arrange one at each corner of a square of side $p+q$, alternating the legs along each side. Their diagonals enclose a square of side $r$ because the two acute angles of a right triangle add to a right angle. Subtract the four triangular areas from the large square.
 

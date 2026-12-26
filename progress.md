@@ -1,6 +1,6 @@
 # Course Progress
 
-Last updated: 2026-12-26
+Last updated: 2026-12-27
 
 ## Overall status
 
@@ -47,8 +47,9 @@ The learner approved the audit and map. The original map named bias and variance
 - [x] Completed learner-review revisions. Added learning objectives, three pause points and scope limits. Aligned the chapter, notebook and worked solution on finite inputs and zero vectors.
 - [x] Before the visual review, verified eight regression tests, ten notebook code cells in a fresh kernel, eight Python blocks and the Markdown links. The tests cover empty input, NaN, both infinities, zero, ordinary, very large and very small finite vectors.
 - [x] Reviewed the four tables. The opening and closing tables distinguish averages from geometric comparisons and now label their units. The arithmetic and glossary tables pair unfamiliar notation with a calculation or quick check.
-- [x] Replaced the text sketch with an [equal-scale triangle](visualizations/01-mathematical-foundations/vector-length.png) to distinguish coordinate sum from direct length. The notebook slider isolates how angle changes cosine and tip distance. Both explanations work without graphics.
-- [x] Ran all 11 code cells in a fresh kernel and inspected the rendered triangle and all six slider presets. All 15 tests passed, including seven geometry and layout checks. Rebuild the PNG by running [vector_figures.py](visualizations/01-mathematical-foundations/vector_figures.py) with Matplotlib. The slider also needs ipywidgets. Verified with Matplotlib 3.11.2 and ipywidgets 8.1.9.
+- [x] Replaced the text sketch with an [equal-scale triangle](visualizations/01-mathematical-foundations/vector-length.svg) to distinguish coordinate sum from direct length. The notebook slider isolates how angle changes cosine and tip distance. Both explanations work without graphics.
+- [x] Ran all 11 code cells in a fresh kernel and inspected the rendered triangle and all six slider presets. All 15 tests passed, including seven geometry and layout checks. Rebuild the SVG and compatibility PNG by running [vector_figures.py](visualizations/01-mathematical-foundations/vector_figures.py) with Matplotlib. The slider also needs ipywidgets. Verified with Matplotlib 3.11.2 and ipywidgets 8.1.9.
+- [x] Applied the course media policy. Inspected the SVG in a rendered Markdown preview and the six notebook slider states. Verified state-specific alt text in the notebook image metadata. The PNG remains available for compatibility.
 - [ ] Learner approval of revised Chapter 01. Chapter 02 remains unstarted pending approval.
 
 ## Module tracker

@@ -1,8 +1,9 @@
-"""Rebuild the chapter image with python vector_figures.py. No random inputs."""
+"""Rebuild the SVG and compatibility PNG with python vector_figures.py. No random inputs."""
 
 import math
 from pathlib import Path
 
+from matplotlib import rc_context
 from matplotlib.figure import Figure
 from matplotlib.patches import Arc, Circle, Polygon
 
@@ -75,4 +76,12 @@ def turn(degrees):
 
 
 if __name__ == "__main__":
-    triangle().savefig(Path(__file__).with_name("vector-length.png"), dpi=160)
+    target = Path(__file__).with_name("vector-length.svg")
+    # Stable element IDs and no timestamp keep repeated SVG exports identical.
+    with rc_context({"svg.hashsalt": "chapter-01-vector-length"}):
+        fig = triangle()
+        fig.savefig(target, metadata={"Date": None, "Title": "System A — vector length"})
+        # Matplotlib leaves trailing spaces in multiline path coordinates.
+        lines = target.read_text(encoding="utf-8").splitlines()
+        target.write_text("".join(line.rstrip() + "\n" for line in lines), encoding="utf-8")
+        fig.savefig(target.with_suffix(".png"), dpi=160)
