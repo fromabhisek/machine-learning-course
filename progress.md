@@ -87,13 +87,24 @@ The learner approved the audit and map. The first map named bias and variance an
 - [x] Ran all ten notebook code cells in a fresh Python 3.12.15 kernel with NumPy 2.5.5. Confirmed the hand fit, the squared condition number example and loss of the normal matrix pivot at separation 1e−8 while the original design retained rank two.
 - [x] Regenerated the SVG twice with identical hashes and inspected its rendered Markdown context. Verified axes, equal scale, labels, endpoints, right angle, squared lengths, alt text and caption. A single fixed triangle shows both candidates. Animation and widget checks are inapplicable. Lab output is numerical.
 - [x] Passed 51 repository tests, checked 679 links across 35 Markdown files and notebooks, and passed the whitespace check. No unresolved chapter issues.
-- [ ] Learner review and approval of Chapter 03. Chapter 04 remains unstarted.
+- [x] Learner approved Chapter 03 on 2026-12-27 and authorized Chapter 04.
+
+## Chapter 04 · Orthogonal bases and QR
+
+- [x] Confirmed sections 4.1–4.4 and the QR portion of Lab A against the approved map.
+- [x] Drafted the coordinate and factorization proofs, worked the tall example and implemented modified Gram–Schmidt and back substitution.
+- [x] Drafted [Chapter 04](textbook/01-mathematical-foundations/04-orthogonal-bases-and-qr.md), twelve exercises and [worked solutions](solutions/01-mathematical-foundations/04-orthogonal-bases-and-qr.md). Extended [Lab A](notebooks/01-mathematical-foundations/01-least-squares.ipynb) with QR comparisons and a separate three-column orthogonality experiment. The SVD comparison remains scheduled for 05.
+- [x] Reviewed the Deep objectives, derivations, rank assumptions, numerical limitations and all twelve exercise–solution pairs. Ran the eight chapter examples and one solution example in order. Verified 321 math expressions with KaTeX.
+- [x] Ran all 13 Lab A code cells in a fresh Python 3.12.15 kernel with NumPy 2.5.5. Verified the original 19 cells were preserved. At separation 1e−8 the three-column experiment gave orthogonality errors of 0.707 for classical and 1.15e−8 for modified Gram–Schmidt despite small reconstruction errors.
+- [x] Inspected numerical output. No new visual was needed for 04. The worked subtractions and numerical comparisons show the differences directly, so figure, animation and widget checks do not apply.
+- [x] Passed 77 repository tests, including NumPy reference checks, dimension and rank diagnostics and rounding cases. Checked 694 links across 37 Markdown files and notebooks and passed the whitespace check. No outstanding technical issues.
+- [ ] Learner review and approval of Chapter 04. Chapter 05 remains unstarted.
 
 ## Module tracker
 
 | # | Module | Status | Notes |
 |---:|---|---|---|
-| 1 | [Mathematical Foundations](textbook/01-mathematical-foundations/00-module-map.md) | Theory drafted | Chapters 01 and 02 approved. Chapter 03 verified, awaiting learner review. |
+| 1 | [Mathematical Foundations](textbook/01-mathematical-foundations/00-module-map.md) | Theory drafted | Chapters 01–03 approved. Chapter 04 verified, awaiting learner review. |
 | 2 | [Generalization and Model Fitting](textbook/02-generalization-and-model-fitting/00-module-map.md) | Map created | Detailed plan · 6 chapters, 15 subchapters · map approved |
 | 3 | [Linear and Logistic Models](textbook/03-linear-and-logistic-models/00-module-map.md) | Map created | Detailed plan · 6 chapters, 13 subchapters · map approved |
 | 4 | [Performance Estimation and Metrics](textbook/04-performance-estimation-and-metrics/00-module-map.md) | Map created | Detailed plan · 6 chapters, 19 subchapters · map approved |
